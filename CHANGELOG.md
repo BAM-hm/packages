@@ -12,6 +12,18 @@ to `main` publishes every changed version at once, so when merging, rename
 
 ## Unreleased
 
+### fix-cortex-a53-843419 1-1 (new)
+
+- Programs no longer crash or misbehave at random on devices with Cortex-A53
+  cores, first the Samsung Galaxy S6. On every update it repairs what Arch Linux
+  ARM's packages leave exposed to a fault of those cores (erratum 843419). Other
+  devices run the repaired programs as before. Omarchy A depends on it.
+
+### mesa, mesa-dev (pkgrel 3)
+
+- OpenGL ES on Arm Mali graphics chips (panfrost), first used by the Samsung
+  Galaxy S6.
+
 ### cellular-intel 0.r1798102700.gd7d9fb9d5aa7-1
 
 - Calls over 2G and 3G have sound without a phone app. A call made over VoLTE
@@ -34,6 +46,15 @@ to `main` publishes every changed version at once, so when merging, rename
 - The iPhone XR has a first profile for data and texts, without calls. Nobody
   has tried it on a phone yet.
 - Restart the phone after this update.
+
+### labwc 1:0.20.2-33
+
+- An app that is out of sight for 10 seconds (minimized, on another workspace
+  or behind a maximized app) gives most of its memory back, so the app in
+  front has more. It keeps running, and is moved back into memory as it is
+  used again. Nothing happens while half of the memory is free.
+  `LABWC_SQUEEZE_HIDDEN_MS` in labwc's `environment` file sets the time in
+  milliseconds; 0 turns it off.
 
 ### labwc 1:0.20.2-32
 
