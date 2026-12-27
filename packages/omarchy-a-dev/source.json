@@ -3,8 +3,8 @@
   "repository": "OrchardLinux/omarchy-a",
   "branch": "main",
   "version": "0.6.3",
-  "revision": 1496,
-  "commit": "6c6507fdf38d04e83ab2e9d6350e09db10f6cf5a",
-  "url": "https://github.com/OrchardLinux/omarchy-a/archive/6c6507fdf38d04e83ab2e9d6350e09db10f6cf5a.tar.gz",
-  "sha256": "51b549f825c09acca0f63efaa5bc69e3cfd40c7d979f74309080b4a013d7ae30"
+  "revision": 1500,
+  "commit": "3db4bcd9b08dd204bdcc4472c1f8b91a4781392c",
+  "url": "https://github.com/OrchardLinux/omarchy-a/archive/3db4bcd9b08dd204bdcc4472c1f8b91a4781392c.tar.gz",
+  "sha256": "5253b3976b8bf83edca8999a249786b4c45ebbc2105b27fca697f72c945e2544"
 }
